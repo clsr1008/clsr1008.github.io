@@ -19,7 +19,7 @@ redirect_from:
 
 I am currently a Master’s student in Computer Science at Sun Yat-sen University, advised by Prof. [Dan Li](https://scholar.google.com/citations?user=YYig2NUAAAAJ&hl=en) and [Jian Lou](https://sites.google.com/view/jianlou). I received my B.Sc. degree in Computer Science from Sun Yat-sen University in 2025.
 
-My research interests lie in time series analysis and data-centric AI. In particular, I study how data quality influences the performance and reliability of machine learning systems, and I am interested in developing practical and principled methods to better evaluate and utilize data in complex temporal scenarios.
+My research interests include **Time Series Analysis**, **Time Series Foundation Models**, **LLM Agents**, and **Data-centric AI**. In particular, I am interested in developing generalizable and reliable approaches for time series modeling, exploring the capabilities of LLM agents in temporal data analysis, and improving data quality to enhance the performance of machine learning systems.
 
 I have published several papers at leading international AI conferences and have led research projects in collaboration with industry partners such as Xiaomi and Huawei. These experiences have helped me better understand the connection between academic research and real-world applications.
 

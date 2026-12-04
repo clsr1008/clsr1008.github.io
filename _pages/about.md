@@ -56,6 +56,7 @@ I have published several papers at leading international AI conferences and have
   Zekai Zhang, Dan Li, **Shunyu Wu**, Junya Cai, Bo Zhang, See Kiong Ng, Zibin Zheng. <span style="color:#d62728; font-weight:600;">(Best Student Paper Award)</span>
 
 # 🎖 Honors and Awards
+- *2026.09* National Scholarship, Sun Yat-sen University.
 - *2025.12* Best Paper Award, The Asia Pacific Prognostics and Health Management Conference 2025 (PHM-AP 2025).
 - *2025.09* First-Class Graduate Scholarship, Sun Yat-sen University.
 - *2024.09* First-Class Undergraduate Scholarship, Sun Yat-sen University.

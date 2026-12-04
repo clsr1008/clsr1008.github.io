@@ -60,6 +60,10 @@ I have published several papers at leading international AI conferences and have
 - *2025.09* First-Class Graduate Scholarship, Sun Yat-sen University.
 - *2024.09* First-Class Undergraduate Scholarship, Sun Yat-sen University.
 
+# 🤝 Academic Services
+- Conference Reviewer: NeurIPS, ICLR, ICML, AAAI
+- Program Committee Member: DASFAA
+
 # 📖 Educations
 - *2025.09 - 2028.06 (now)*, Master, Sun Yat-sen University, Zhuhai.
 - *2021.09 - 2025.06*, Undergraduate, School of Software Engineering, Sun Yat-sen University, Zhuhai.
